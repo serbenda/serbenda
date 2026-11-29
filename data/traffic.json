@@ -2,7 +2,7 @@
  "gc": {
   "countries": [
    {
-    "count": 2055,
+    "count": 2086,
     "name": "Spain"
    },
    {
@@ -53,16 +53,16 @@
   "days": 30,
   "devices": {
    "computer": 622,
-   "phone": 1622
+   "phone": 1653
   },
-  "end": "2026-11-28",
+  "end": "2026-11-29",
   "referrers": [
    {
-    "count": 678,
+    "count": 689,
     "name": "(unknown)"
    },
    {
-    "count": 565,
+    "count": 566,
     "name": "www.linkedin.com"
    },
    {
@@ -86,12 +86,12 @@
     "name": "hucha.bendi.dev/quien-gasta"
    },
    {
-    "count": 38,
-    "name": "bolsillo.bendi.dev"
+    "count": 39,
+    "name": "ayudas.bendi.dev"
    },
    {
-    "count": 36,
-    "name": "ayudas.bendi.dev"
+    "count": 38,
+    "name": "bolsillo.bendi.dev"
    },
    {
     "count": 35,
@@ -130,15 +130,15 @@
     "name": "bolsillo.bendi.dev/hipoteca"
    },
    {
-    "count": 7,
-    "name": "github.com"
+    "count": 8,
+    "name": "ayudas.bendi.dev/catalogo"
    },
    {
     "count": 7,
-    "name": "teams.public.onecdn.static.microsoft"
+    "name": "github.com"
    }
   ],
-  "start": "2026-10-29"
+  "start": "2026-10-30"
  },
  "goatcounter": "serbenda",
  "repos": {
@@ -283,13 +283,17 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     1,
+     1
     ]
    },
    "description": "",
    "gc": {
     "devices": {
      "computer": 9,
-     "phone": 45
+     "phone": 46
     },
     "referrers": [
      {
@@ -334,7 +338,8 @@
     "2026-11-25": 51,
     "2026-11-26": 53,
     "2026-11-27": 54,
-    "2026-11-28": 54
+    "2026-11-28": 54,
+    "2026-11-29": 55
    },
    "pages_path": "/alvaros/",
    "pages_paths": [
@@ -371,7 +376,8 @@
     "2026-11-25": 29,
     "2026-11-26": 30,
     "2026-11-27": 31,
-    "2026-11-28": 31
+    "2026-11-28": 31,
+    "2026-11-29": 32
    },
    "pushed_at": "2026-11-07T14:09:34Z",
    "referrers": [],
@@ -515,6 +521,10 @@
      0
     ],
     "2026-11-27": [
+     0,
+     0
+    ],
+    "2026-11-28": [
      0,
      0
     ]
@@ -677,13 +687,17 @@
     "2026-11-27": [
      12,
      6
+    ],
+    "2026-11-28": [
+     29,
+     12
     ]
    },
    "description": "Visor de la situación mundial: mapa en tiempo real con conflictos, noticias y catástrofes naturales, y un nivel de alerta por país que detecta cuándo algo se está calentando.",
    "gc": {
     "devices": {
      "computer": 5,
-     "phone": 3
+     "phone": 4
     },
     "referrers": [
      {
@@ -724,14 +738,15 @@
     "2026-11-25": 6,
     "2026-11-26": 6,
     "2026-11-27": 8,
-    "2026-11-28": 8
+    "2026-11-28": 8,
+    "2026-11-29": 9
    },
    "pages_path": "/atalaya/",
    "pages_paths": [
     "/atalaya/"
    ],
    "pages_url": "https://serbenda.github.io/atalaya/",
-   "pushed_at": "2026-11-28T07:42:15Z",
+   "pushed_at": "2026-11-29T12:35:32Z",
    "referrers": [
     {
      "count": 1,
@@ -902,6 +917,10 @@
     "2026-11-27": [
      2,
      1
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -1050,17 +1069,21 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    },
    "description": "Find out which public benefits you may be entitled to in Spain. A few questions, step-by-step guidance, no sign-up and nothing leaves your browser.",
    "gc": {
     "devices": {
      "computer": 21,
-     "phone": 84
+     "phone": 86
     },
     "referrers": [
      {
-      "count": 59,
+      "count": 60,
       "name": "(unknown)"
      },
      {
@@ -1076,12 +1099,12 @@
       "name": "lnkd.in"
      },
      {
-      "count": 2,
-      "name": "Google"
+      "count": 3,
+      "name": "ayudas.bendi.dev/catalogo"
      },
      {
       "count": 2,
-      "name": "ayudas.bendi.dev/catalogo"
+      "name": "Google"
      },
      {
       "count": 1,
@@ -1129,7 +1152,8 @@
     "2026-11-25": 154,
     "2026-11-26": 154,
     "2026-11-27": 157,
-    "2026-11-28": 157
+    "2026-11-28": 157,
+    "2026-11-29": 107
    },
    "pages_path": "/ayudas/",
    "pages_paths": [
@@ -1290,6 +1314,10 @@
     "2026-11-27": [
      1,
      1
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -1464,6 +1492,10 @@
      0
     ],
     "2026-11-27": [
+     0,
+     0
+    ],
+    "2026-11-28": [
      0,
      0
     ]
@@ -1648,6 +1680,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -1820,6 +1856,10 @@
     "2026-11-27": [
      2,
      1
+    ],
+    "2026-11-28": [
+     2,
+     1
     ]
    },
    "description": "Precio de la luz hora a hora, gasolineras más baratas y simulador de hipoteca con datos públicos de España.",
@@ -1903,7 +1943,8 @@
     "2026-11-25": 127,
     "2026-11-26": 127,
     "2026-11-27": 135,
-    "2026-11-28": 135
+    "2026-11-28": 135,
+    "2026-11-29": 135
    },
    "pages_path": "/bolsillo/",
    "pages_paths": [
@@ -2103,6 +2144,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -2203,6 +2248,10 @@
     "2026-11-27": [
      40,
      18
+    ],
+    "2026-11-28": [
+     66,
+     28
     ]
    },
    "description": "",
@@ -2245,7 +2294,8 @@
     "2026-11-25": 0,
     "2026-11-26": 0,
     "2026-11-27": 0,
-    "2026-11-28": 0
+    "2026-11-28": 0,
+    "2026-11-29": 0
    },
    "pages_path": "/bsketch/",
    "pages_paths": [
@@ -2358,6 +2408,10 @@
     "2026-11-27": [
      3,
      1
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -2534,17 +2588,21 @@
     "2026-11-27": [
      1,
      1
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    },
    "description": "Juego de chapas de los 80: la vuelta ciclista por turnos, para jugar en el móvil o la tablet. Hecho para jugar con mis hijas.",
    "gc": {
     "devices": {
      "computer": 5,
-     "phone": 17
+     "phone": 21
     },
     "referrers": [
      {
-      "count": 15,
+      "count": 18,
       "name": "(unknown)"
      },
      {
@@ -2589,7 +2647,8 @@
     "2026-11-25": 18,
     "2026-11-26": 20,
     "2026-11-27": 22,
-    "2026-11-28": 22
+    "2026-11-28": 22,
+    "2026-11-29": 26
    },
    "pages_path": "/chapas/",
    "pages_paths": [
@@ -2626,7 +2685,8 @@
     "2026-11-25": 11,
     "2026-11-26": 14,
     "2026-11-27": 16,
-    "2026-11-28": 16
+    "2026-11-28": 16,
+    "2026-11-29": 20
    },
    "pushed_at": "2026-10-30T12:53:31Z",
    "referrers": [],
@@ -2804,6 +2864,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -2978,6 +3042,10 @@
      0
     ],
     "2026-11-27": [
+     0,
+     0
+    ],
+    "2026-11-28": [
      0,
      0
     ]
@@ -3162,6 +3230,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -3326,6 +3398,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    },
    "description": "Guía práctica de alimentación para toda la familia: perder peso sin dietas milagro, comer bien de pequeños y rendir entrenando. Basada en fuentes públicas.",
@@ -3368,7 +3444,8 @@
     "2026-11-25": 11,
     "2026-11-26": 11,
     "2026-11-27": 11,
-    "2026-11-28": 11
+    "2026-11-28": 11,
+    "2026-11-29": 11
    },
    "pages_path": "/despensa/",
    "pages_paths": [
@@ -3547,6 +3624,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -3723,6 +3804,10 @@
     "2026-11-27": [
      1,
      1
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    },
    "description": "Beat 'em up de fantasía en pixel art: cuatro héroes del equipo de desarrollo, solos o en cooperativo, cruzan las catacumbas del CPD, las cuevas del Mainframe y la nube. Sin dependencias, funciona en el navegador y en el móvil.",
@@ -3782,7 +3867,8 @@
     "2026-11-25": 23,
     "2026-11-26": 24,
     "2026-11-27": 25,
-    "2026-11-28": 25
+    "2026-11-28": 25,
+    "2026-11-29": 25
    },
    "pages_path": "/dungeons-and-deployments/",
    "pages_paths": [
@@ -3819,7 +3905,8 @@
     "2026-11-25": 12,
     "2026-11-26": 13,
     "2026-11-27": 13,
-    "2026-11-28": 13
+    "2026-11-28": 13,
+    "2026-11-29": 13
    },
    "pushed_at": "2026-10-30T14:03:11Z",
    "referrers": [],
@@ -3995,6 +4082,10 @@
      0
     ],
     "2026-11-27": [
+     0,
+     0
+    ],
+    "2026-11-28": [
      0,
      0
     ]
@@ -4173,6 +4264,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    },
    "description": "This repository is for academic purposes and belongs to Roberto Gonzalez Rey and Sergio Santiago Bendaña Quesada. It is part of a final project for the Master of Blockchain program at the European University of Madrid (UEM). The code contained in this repository is not intended for commercial use and is solely for educational and research purposes.",
@@ -4184,11 +4279,6 @@
     {
      "count": 1,
      "referrer": "github.com",
-     "uniques": 1
-    },
-    {
-     "count": 1,
-     "referrer": "linkedin.com",
      "uniques": 1
     }
    ],
@@ -4364,6 +4454,10 @@
      0
     ],
     "2026-11-27": [
+     0,
+     0
+    ],
+    "2026-11-28": [
      0,
      0
     ]
@@ -4542,6 +4636,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    },
    "description": "Juego de lucha 2D estilo recreativa de los 90 con políticos ficticios. HTML + JS, sin dependencias.",
@@ -4589,7 +4687,8 @@
     "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-27": 2,
-    "2026-11-28": 2
+    "2026-11-28": 2,
+    "2026-11-29": 2
    },
    "pages_path": "/hemiciclo-fighters/",
    "pages_paths": [
@@ -4626,7 +4725,8 @@
     "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-27": 2,
-    "2026-11-28": 2
+    "2026-11-28": 2,
+    "2026-11-29": 2
    },
    "pushed_at": "2026-10-30T12:52:52Z",
    "referrers": [],
@@ -4804,6 +4904,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -4972,17 +5076,21 @@
     "2026-11-27": [
      2,
      2
+    ],
+    "2026-11-28": [
+     2,
+     2
     ]
    },
    "description": "Dónde va el dinero público en España, explicado claro. Datos oficiales actualizados automáticamente.",
    "gc": {
     "devices": {
      "computer": 260,
-     "phone": 1100
+     "phone": 1105
     },
     "referrers": [
      {
-      "count": 511,
+      "count": 512,
       "name": "www.linkedin.com"
      },
      {
@@ -4990,7 +5098,7 @@
       "name": "hucha.bendi.dev"
      },
      {
-      "count": 223,
+      "count": 225,
       "name": "(unknown)"
      },
      {
@@ -5055,7 +5163,8 @@
     "2026-11-25": 1347,
     "2026-11-26": 1349,
     "2026-11-27": 1359,
-    "2026-11-28": 1360
+    "2026-11-28": 1360,
+    "2026-11-29": 1365
    },
    "pages_path": "/hucha/",
    "pages_paths": [
@@ -5076,7 +5185,7 @@
    "pushed_at": "2026-11-07T15:52:50Z",
    "referrers": [
     {
-     "count": 5,
+     "count": 4,
      "referrer": "github.com",
      "uniques": 1
     }
@@ -5247,6 +5356,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -5415,13 +5528,17 @@
     "2026-11-27": [
      6,
      1
+    ],
+    "2026-11-28": [
+     5,
+     1
     ]
    },
    "description": "Mapa en tiempo real de los autobuses de EMT Madrid que llegan a tus paradas: dónde están, cuánto les falta y si te da tiempo a salir.",
    "gc": {
     "devices": {
      "computer": 2,
-     "phone": 4
+     "phone": 5
     },
     "referrers": []
    },
@@ -5457,7 +5574,8 @@
     "2026-11-25": 5,
     "2026-11-26": 5,
     "2026-11-27": 6,
-    "2026-11-28": 6
+    "2026-11-28": 6,
+    "2026-11-29": 7
    },
    "pages_path": "/marquesina/",
    "pages_paths": [
@@ -5638,6 +5756,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -5734,6 +5856,10 @@
     "2026-11-27": [
      4,
      3
+    ],
+    "2026-11-28": [
+     13,
+     6
     ]
    },
    "description": "A Claude Code template for any new project: a sandboxed agent behind a guard hook, git hooks and CI (Gitleaks, Semgrep, OSV-Scanner), with light and full modes for any stack.",
@@ -5743,7 +5869,7 @@
    "pushed_at": "2026-11-26T09:33:40Z",
    "referrers": [
     {
-     "count": 8,
+     "count": 7,
      "referrer": "github.com",
      "uniques": 2
     }
@@ -5840,6 +5966,10 @@
      1
     ],
     "2026-11-27": [
+     0,
+     0
+    ],
+    "2026-11-28": [
      0,
      0
     ]
@@ -6157,6 +6287,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    },
    "description": "Iniciación a la radioafición: escucha estaciones de todo el mundo, aprende cómo funciona y da tus primeros pasos como radioaficionado.",
@@ -6236,7 +6370,8 @@
     "2026-11-25": 72,
     "2026-11-26": 72,
     "2026-11-27": 77,
-    "2026-11-28": 77
+    "2026-11-28": 77,
+    "2026-11-29": 77
    },
    "pages_path": "/radio/",
    "pages_paths": [
@@ -6426,6 +6561,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -6602,6 +6741,10 @@
     "2026-11-27": [
      1,
      1
+    ],
+    "2026-11-28": [
+     3,
+     3
     ]
    },
    "description": "Despierta, desayuna, asea, viste y esquiva el tráfico: ¡lleva a los peques al cole antes de la campana! 🏫⏰",
@@ -6653,7 +6796,8 @@
     "2026-11-25": 10,
     "2026-11-26": 10,
     "2026-11-27": 11,
-    "2026-11-28": 11
+    "2026-11-28": 11,
+    "2026-11-29": 11
    },
    "pages_path": "/school-rush/",
    "pages_paths": [
@@ -6690,7 +6834,8 @@
     "2026-11-25": 8,
     "2026-11-26": 8,
     "2026-11-27": 9,
-    "2026-11-28": 9
+    "2026-11-28": 9,
+    "2026-11-29": 9
    },
    "pushed_at": "2026-11-07T09:17:48Z",
    "referrers": [
@@ -6874,6 +7019,10 @@
     "2026-11-27": [
      1,
      1
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -7050,6 +7199,10 @@
     "2026-11-27": [
      14,
      7
+    ],
+    "2026-11-28": [
+     28,
+     16
     ]
    },
    "description": "Config files for my GitHub profile.",
@@ -7092,14 +7245,15 @@
     "2026-11-25": 0,
     "2026-11-26": 0,
     "2026-11-27": 0,
-    "2026-11-28": 0
+    "2026-11-28": 0,
+    "2026-11-29": 0
    },
    "pages_path": "/serbenda/",
    "pages_paths": [
     "/serbenda/"
    ],
    "pages_url": "https://serbenda.github.io/serbenda/",
-   "pushed_at": "2026-11-27T15:10:28Z",
+   "pushed_at": "2026-11-28T14:16:09Z",
    "referrers": [],
    "stars": 0,
    "url": "https://github.com/serbenda/serbenda",
@@ -7275,6 +7429,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -7447,6 +7605,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    },
    "description": "Bendi’s personal site: about me, an arcade zone with my games and their visits · bendi.dev",
@@ -7489,7 +7651,8 @@
     "2026-11-25": 176,
     "2026-11-26": 180,
     "2026-11-27": 188,
-    "2026-11-28": 189
+    "2026-11-28": 189,
+    "2026-11-29": 0
    },
    "pages_path": "/",
    "pages_paths": [
@@ -7672,6 +7835,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -7804,6 +7971,10 @@
     "2026-11-27": [
      278,
      18
+    ],
+    "2026-11-28": [
+     100,
+     36
     ]
    },
    "description": "",
@@ -7846,7 +8017,8 @@
     "2026-11-25": 0,
     "2026-11-26": 0,
     "2026-11-27": 0,
-    "2026-11-28": 0
+    "2026-11-28": 0,
+    "2026-11-29": 0
    },
    "pages_path": "/snowlog/",
    "pages_paths": [
@@ -7991,6 +8163,10 @@
     "2026-11-27": [
      7,
      1
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -8155,6 +8331,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     2,
+     2
     ]
    },
    "description": "Inglés de A1 a C1 para todos: día a día, entrevistas, reuniones, temas técnicos y expresiones reales. Lectura fácil, audio en cada frase y a tu ritmo, también pensado para personas con dislexia.",
@@ -8197,7 +8377,8 @@
     "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-27": 3,
-    "2026-11-28": 3
+    "2026-11-28": 3,
+    "2026-11-29": 3
    },
    "pages_path": "/stand-up/",
    "pages_paths": [
@@ -8366,6 +8547,10 @@
      0
     ],
     "2026-11-27": [
+     0,
+     0
+    ],
+    "2026-11-28": [
      0,
      0
     ]
@@ -8544,13 +8729,17 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    },
    "description": "Cuentos interactivos para leer en voz alta, pensados para la dislexia: pistas al azar, 4 niveles y reconocimiento de voz.",
    "gc": {
     "devices": {
      "computer": 13,
-     "phone": 23
+     "phone": 24
     },
     "referrers": [
      {
@@ -8599,7 +8788,8 @@
     "2026-11-25": 35,
     "2026-11-26": 35,
     "2026-11-27": 36,
-    "2026-11-28": 36
+    "2026-11-28": 36,
+    "2026-11-29": 37
    },
    "pages_path": "/story-reader/",
    "pages_paths": [
@@ -8636,7 +8826,8 @@
     "2026-11-25": 15,
     "2026-11-26": 15,
     "2026-11-27": 16,
-    "2026-11-28": 16
+    "2026-11-28": 16,
+    "2026-11-29": 17
    },
    "pushed_at": "2026-11-01T20:37:20Z",
    "referrers": [],
@@ -8814,6 +9005,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   },
@@ -8974,6 +9169,10 @@
     "2026-11-27": [
      773,
      219
+    ],
+    "2026-11-28": [
+     683,
+     175
     ]
    },
    "description": "Real-time status of the IT services we use every day: GitHub, Microsoft 365, Azure, Red Hat, Google Cloud, AWS, Cloudflare, and more. Track incidents, scheduled maintenance, and service outages—all in one dashboard.",
@@ -9021,14 +9220,15 @@
     "2026-11-25": 5,
     "2026-11-26": 5,
     "2026-11-27": 6,
-    "2026-11-28": 6
+    "2026-11-28": 6,
+    "2026-11-29": 6
    },
    "pages_path": "/uptime/",
    "pages_paths": [
     "/uptime/"
    ],
    "pages_url": "https://serbenda.github.io/uptime/",
-   "pushed_at": "2026-11-28T14:10:44Z",
+   "pushed_at": "2026-11-29T14:10:40Z",
    "referrers": [
     {
      "count": 1,
@@ -9194,6 +9394,10 @@
     "2026-11-27": [
      0,
      0
+    ],
+    "2026-11-28": [
+     0,
+     0
     ]
    }
   }
@@ -9228,8 +9432,9 @@
   "2026-11-25": 2044,
   "2026-11-26": 2055,
   "2026-11-27": 2100,
-  "2026-11-28": 2102
+  "2026-11-28": 2102,
+  "2026-11-29": 2275
  },
- "updated": "2026-11-28T14:15:00+00:00",
+ "updated": "2026-11-29T14:17:07+00:00",
  "user": "serbenda"
 }
