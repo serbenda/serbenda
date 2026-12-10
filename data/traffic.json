@@ -2,11 +2,11 @@
  "gc": {
   "countries": [
    {
-    "count": 491,
+    "count": 469,
     "name": "Spain"
    },
    {
-    "count": 23,
+    "count": 22,
     "name": "United States"
    },
    {
@@ -43,39 +43,39 @@
    },
    {
     "count": 1,
-    "name": "Ecuador"
+    "name": "India"
    },
    {
     "count": 1,
-    "name": "United Kingdom"
+    "name": "Japan"
    }
   ],
   "days": 30,
   "devices": {
-   "computer": 162,
-   "phone": 375
+   "computer": 161,
+   "phone": 352
   },
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "referrers": [
    {
-    "count": 243,
+    "count": 233,
     "name": "(unknown)"
    },
    {
-    "count": 28,
+    "count": 26,
     "name": "www.linkedin.com"
    },
    {
-    "count": 24,
+    "count": 23,
     "name": "ayudas.bendi.dev"
-   },
-   {
-    "count": 15,
-    "name": "com.linkedin.android"
    },
    {
     "count": 14,
     "name": "hucha.bendi.dev"
+   },
+   {
+    "count": 13,
+    "name": "com.linkedin.android"
    },
    {
     "count": 10,
@@ -127,18 +127,18 @@
    },
    {
     "count": 2,
+    "name": "hucha.bendi.dev/quien-gasta"
+   },
+   {
+    "count": 2,
     "name": "hucha.bendi.dev/presupuesto"
    },
    {
     "count": 2,
     "name": "radio.bendi.dev/entender"
-   },
-   {
-    "count": 2,
-    "name": "radio.bendi.dev/espectro"
    }
   ],
-  "start": "2026-11-09"
+  "start": "2026-11-10"
  },
  "goatcounter": "serbenda",
  "repos": {
@@ -333,11 +333,11 @@
    "gc": {
     "devices": {
      "computer": 6,
-     "phone": 22
+     "phone": 20
     },
     "referrers": [
      {
-      "count": 20,
+      "count": 16,
       "name": "(unknown)"
      },
      {
@@ -389,7 +389,8 @@
     "2026-12-06": 55,
     "2026-12-07": 56,
     "2026-12-08": 56,
-    "2026-12-09": 57
+    "2026-12-09": 57,
+    "2026-12-10": 58
    },
    "pages_path": "/alvaros/",
    "pages_paths": [
@@ -437,7 +438,8 @@
     "2026-12-06": 32,
     "2026-12-07": 32,
     "2026-12-08": 32,
-    "2026-12-09": 32
+    "2026-12-09": 32,
+    "2026-12-10": 32
    },
    "pushed_at": "2026-11-07T14:09:34Z",
    "referrers": [],
@@ -837,7 +839,7 @@
    "gc": {
     "devices": {
      "computer": 6,
-     "phone": 4
+     "phone": 3
     },
     "referrers": [
      {
@@ -889,14 +891,15 @@
     "2026-12-06": 10,
     "2026-12-07": 10,
     "2026-12-08": 10,
-    "2026-12-09": 10
+    "2026-12-09": 10,
+    "2026-12-10": 10
    },
    "pages_path": "/atalaya/",
    "pages_paths": [
     "/atalaya/"
    ],
    "pages_url": "https://serbenda.github.io/atalaya/",
-   "pushed_at": "2026-12-09T18:56:06Z",
+   "pushed_at": "2026-12-10T08:16:59Z",
    "referrers": [
     {
      "count": 2,
@@ -1314,19 +1317,19 @@
    "gc": {
     "devices": {
      "computer": 11,
-     "phone": 70
+     "phone": 69
     },
     "referrers": [
      {
-      "count": 35,
+      "count": 33,
       "name": "(unknown)"
      },
      {
-      "count": 21,
+      "count": 20,
       "name": "www.linkedin.com"
      },
      {
-      "count": 13,
+      "count": 11,
       "name": "com.linkedin.android"
      },
      {
@@ -1394,7 +1397,8 @@
     "2026-12-06": 164,
     "2026-12-07": 164,
     "2026-12-08": 164,
-    "2026-12-09": 108
+    "2026-12-09": 108,
+    "2026-12-10": 108
    },
    "pages_path": "/ayudas/",
    "pages_paths": [
@@ -2351,7 +2355,8 @@
     "2026-12-06": 136,
     "2026-12-07": 136,
     "2026-12-08": 136,
-    "2026-12-09": 138
+    "2026-12-09": 138,
+    "2026-12-10": 138
    },
    "pages_path": "/bolsillo/",
    "pages_paths": [
@@ -2792,14 +2797,15 @@
     "2026-12-06": 0,
     "2026-12-07": 0,
     "2026-12-08": 0,
-    "2026-12-09": 0
+    "2026-12-09": 0,
+    "2026-12-10": 0
    },
    "pages_path": "/bsketch/",
    "pages_paths": [
     "/bsketch/"
    ],
    "pages_url": "https://serbenda.github.io/bsketch/",
-   "pushed_at": "2026-12-08T19:39:01Z",
+   "pushed_at": "2026-12-10T13:53:22Z",
    "referrers": [
     {
      "count": 14,
@@ -3175,11 +3181,11 @@
    "gc": {
     "devices": {
      "computer": 2,
-     "phone": 31
+     "phone": 35
     },
     "referrers": [
      {
-      "count": 28,
+      "count": 32,
       "name": "(unknown)"
      }
     ]
@@ -3227,7 +3233,8 @@
     "2026-12-06": 35,
     "2026-12-07": 36,
     "2026-12-08": 36,
-    "2026-12-09": 40
+    "2026-12-09": 40,
+    "2026-12-10": 44
    },
    "pages_path": "/chapas/",
    "pages_paths": [
@@ -3275,7 +3282,8 @@
     "2026-12-06": 27,
     "2026-12-07": 28,
     "2026-12-08": 28,
-    "2026-12-09": 31
+    "2026-12-09": 31,
+    "2026-12-10": 34
    },
    "pushed_at": "2026-10-30T12:53:31Z",
    "referrers": [
@@ -4210,7 +4218,8 @@
     "2026-12-06": 11,
     "2026-12-07": 11,
     "2026-12-08": 11,
-    "2026-12-09": 11
+    "2026-12-09": 11,
+    "2026-12-10": 11
    },
    "pages_path": "/despensa/",
    "pages_paths": [
@@ -4659,11 +4668,11 @@
    "gc": {
     "devices": {
      "computer": 3,
-     "phone": 5
+     "phone": 4
     },
     "referrers": [
      {
-      "count": 5,
+      "count": 4,
       "name": "(unknown)"
      },
      {
@@ -4715,7 +4724,8 @@
     "2026-12-06": 25,
     "2026-12-07": 25,
     "2026-12-08": 25,
-    "2026-12-09": 25
+    "2026-12-09": 25,
+    "2026-12-10": 25
    },
    "pages_path": "/dungeons-and-deployments/",
    "pages_paths": [
@@ -4763,7 +4773,8 @@
     "2026-12-06": 13,
     "2026-12-07": 13,
     "2026-12-08": 13,
-    "2026-12-09": 13
+    "2026-12-09": 13,
+    "2026-12-10": 13
    },
    "pushed_at": "2026-10-30T14:03:11Z",
    "referrers": [],
@@ -5574,6 +5585,152 @@
     ]
    }
   },
+  "garabatia": {
+   "clones": {
+    "2026-11-27": [
+     0,
+     0
+    ],
+    "2026-11-28": [
+     0,
+     0
+    ],
+    "2026-11-29": [
+     0,
+     0
+    ],
+    "2026-11-30": [
+     0,
+     0
+    ],
+    "2026-12-01": [
+     0,
+     0
+    ],
+    "2026-12-02": [
+     0,
+     0
+    ],
+    "2026-12-03": [
+     0,
+     0
+    ],
+    "2026-12-04": [
+     0,
+     0
+    ],
+    "2026-12-05": [
+     0,
+     0
+    ],
+    "2026-12-06": [
+     0,
+     0
+    ],
+    "2026-12-07": [
+     0,
+     0
+    ],
+    "2026-12-08": [
+     0,
+     0
+    ],
+    "2026-12-09": [
+     0,
+     0
+    ],
+    "2026-12-10": [
+     0,
+     0
+    ]
+   },
+   "description": "",
+   "gc": {
+    "devices": {
+     "computer": 0,
+     "phone": 0
+    },
+    "referrers": []
+   },
+   "language": "JavaScript",
+   "pages": true,
+   "pages_hits": {
+    "2026-12-10": 0
+   },
+   "pages_path": "/garabatia/",
+   "pages_paths": [
+    "/garabatia/",
+    "/garabatia/colorear.html",
+    "/garabatia/en/",
+    "/garabatia/en/colorear.html",
+    "/garabatia/en/legal.html",
+    "/garabatia/game/",
+    "/garabatia/legal.html"
+   ],
+   "pages_url": "https://garabatia.com/",
+   "pushed_at": "2026-12-10T11:26:23Z",
+   "referrers": [],
+   "stars": 0,
+   "url": "https://github.com/serbenda/garabatia",
+   "views": {
+    "2026-11-27": [
+     0,
+     0
+    ],
+    "2026-11-28": [
+     0,
+     0
+    ],
+    "2026-11-29": [
+     0,
+     0
+    ],
+    "2026-11-30": [
+     0,
+     0
+    ],
+    "2026-12-01": [
+     0,
+     0
+    ],
+    "2026-12-02": [
+     0,
+     0
+    ],
+    "2026-12-03": [
+     0,
+     0
+    ],
+    "2026-12-04": [
+     0,
+     0
+    ],
+    "2026-12-05": [
+     0,
+     0
+    ],
+    "2026-12-06": [
+     0,
+     0
+    ],
+    "2026-12-07": [
+     0,
+     0
+    ],
+    "2026-12-08": [
+     0,
+     0
+    ],
+    "2026-12-09": [
+     0,
+     0
+    ],
+    "2026-12-10": [
+     0,
+     0
+    ]
+   }
+  },
   "garabatos": {
    "clones": {
     "2026-11-21": [
@@ -5658,7 +5815,7 @@
     "referrers": []
    },
    "language": "JavaScript",
-   "pages": true,
+   "pages": false,
    "pages_hits": {
     "2026-10-30": 0,
     "2026-10-31": 0,
@@ -5707,7 +5864,7 @@
     "/garabatos/"
    ],
    "pages_url": "https://serbenda.github.io/garabatos/",
-   "pushed_at": "2026-12-08T19:10:33Z",
+   "pushed_at": "2026-12-10T10:30:59Z",
    "referrers": [
     {
      "count": 5,
@@ -6067,7 +6224,8 @@
     "2026-12-06": 3,
     "2026-12-07": 3,
     "2026-12-08": 3,
-    "2026-12-09": 3
+    "2026-12-09": 3,
+    "2026-12-10": 3
    },
    "pages_path": "/hemiciclo-fighters/",
    "pages_paths": [
@@ -6115,7 +6273,8 @@
     "2026-12-06": 2,
     "2026-12-07": 2,
     "2026-12-08": 2,
-    "2026-12-09": 2
+    "2026-12-09": 2,
+    "2026-12-10": 2
    },
    "pushed_at": "2026-10-30T12:52:52Z",
    "referrers": [
@@ -6560,8 +6719,8 @@
    "description": "Dónde va el dinero público en España, explicado claro. Datos oficiales actualizados automáticamente.",
    "gc": {
     "devices": {
-     "computer": 26,
-     "phone": 62
+     "computer": 27,
+     "phone": 61
     },
     "referrers": [
      {
@@ -6573,7 +6732,7 @@
       "name": "hucha.bendi.dev"
      },
      {
-      "count": 5,
+      "count": 4,
       "name": "www.linkedin.com"
      },
      {
@@ -6590,6 +6749,10 @@
      },
      {
       "count": 2,
+      "name": "hucha.bendi.dev/quien-gasta"
+     },
+     {
+      "count": 2,
       "name": "hucha.bendi.dev/presupuesto"
      },
      {
@@ -6599,10 +6762,6 @@
      {
       "count": 1,
       "name": "www.bing.com"
-     },
-     {
-      "count": 1,
-      "name": "hucha.bendi.dev/fuentes"
      }
     ]
    },
@@ -6649,7 +6808,8 @@
     "2026-12-06": 1372,
     "2026-12-07": 1377,
     "2026-12-08": 1378,
-    "2026-12-09": 1378
+    "2026-12-09": 1378,
+    "2026-12-10": 1385
    },
    "pages_path": "/hucha/",
    "pages_paths": [
@@ -7097,7 +7257,7 @@
    "gc": {
     "devices": {
      "computer": 4,
-     "phone": 5
+     "phone": 4
     },
     "referrers": [
      {
@@ -7149,7 +7309,8 @@
     "2026-12-06": 8,
     "2026-12-07": 8,
     "2026-12-08": 8,
-    "2026-12-09": 9
+    "2026-12-09": 9,
+    "2026-12-10": 9
    },
    "pages_path": "/marquesina/",
    "pages_paths": [
@@ -7882,7 +8043,8 @@
     "2026-12-06": 1,
     "2026-12-07": 1,
     "2026-12-08": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-10": 1
    },
    "pages_path": "/punchclock/",
    "pages_paths": [
@@ -8273,7 +8435,7 @@
    "gc": {
     "devices": {
      "computer": 14,
-     "phone": 5
+     "phone": 3
     },
     "referrers": [
      {
@@ -8349,7 +8511,8 @@
     "2026-12-06": 78,
     "2026-12-07": 78,
     "2026-12-08": 78,
-    "2026-12-09": 78
+    "2026-12-09": 78,
+    "2026-12-10": 78
    },
    "pages_path": "/radio/",
    "pages_paths": [
@@ -8859,7 +9022,8 @@
     "2026-12-06": 11,
     "2026-12-07": 11,
     "2026-12-08": 11,
-    "2026-12-09": 11
+    "2026-12-09": 11,
+    "2026-12-10": 11
    },
    "pages_path": "/school-rush/",
    "pages_paths": [
@@ -8907,7 +9071,8 @@
     "2026-12-06": 9,
     "2026-12-07": 9,
     "2026-12-08": 9,
-    "2026-12-09": 9
+    "2026-12-09": 9,
+    "2026-12-10": 9
    },
    "pushed_at": "2026-11-07T09:17:48Z",
    "referrers": [
@@ -9408,14 +9573,15 @@
     "2026-12-06": 0,
     "2026-12-07": 0,
     "2026-12-08": 0,
-    "2026-12-09": 0
+    "2026-12-09": 0,
+    "2026-12-10": 0
    },
    "pages_path": "/serbenda/",
    "pages_paths": [
     "/serbenda/"
    ],
    "pages_url": "https://serbenda.github.io/serbenda/",
-   "pushed_at": "2026-12-08T16:47:46Z",
+   "pushed_at": "2026-12-09T19:01:48Z",
    "referrers": [],
    "stars": 0,
    "url": "https://github.com/serbenda/serbenda",
@@ -9904,7 +10070,8 @@
     "2026-12-06": 205,
     "2026-12-07": 208,
     "2026-12-08": 208,
-    "2026-12-09": 0
+    "2026-12-09": 0,
+    "2026-12-10": 0
    },
    "pages_path": "/",
    "pages_paths": [
@@ -10360,14 +10527,15 @@
     "2026-12-06": 0,
     "2026-12-07": 0,
     "2026-12-08": 0,
-    "2026-12-09": 0
+    "2026-12-09": 0,
+    "2026-12-10": 0
    },
    "pages_path": "/snowlog/",
    "pages_paths": [
     "/snowlog/"
    ],
    "pages_url": "https://serbenda.github.io/snowlog/",
-   "pushed_at": "2026-12-08T19:46:37Z",
+   "pushed_at": "2026-12-10T14:03:02Z",
    "referrers": [
     {
      "count": 3,
@@ -10763,7 +10931,7 @@
    "gc": {
     "devices": {
      "computer": 1,
-     "phone": 2
+     "phone": 1
     },
     "referrers": []
    },
@@ -10809,7 +10977,8 @@
     "2026-12-05": 3,
     "2026-12-06": 3,
     "2026-12-07": 3,
-    "2026-12-08": 3
+    "2026-12-08": 3,
+    "2026-12-10": 3
    },
    "pages_path": "/stand-up/",
    "pages_paths": [
@@ -11256,7 +11425,7 @@
    "gc": {
     "devices": {
      "computer": 2,
-     "phone": 8
+     "phone": 7
     },
     "referrers": [
      {
@@ -11312,7 +11481,8 @@
     "2026-12-06": 37,
     "2026-12-07": 38,
     "2026-12-08": 38,
-    "2026-12-09": 38
+    "2026-12-09": 38,
+    "2026-12-10": 38
    },
    "pages_path": "/story-reader/",
    "pages_paths": [
@@ -11360,7 +11530,8 @@
     "2026-12-06": 17,
     "2026-12-07": 18,
     "2026-12-08": 18,
-    "2026-12-09": 18
+    "2026-12-09": 18,
+    "2026-12-10": 18
    },
    "pushed_at": "2026-11-01T20:37:20Z",
    "referrers": [],
@@ -11792,7 +11963,7 @@
    "gc": {
     "devices": {
      "computer": 3,
-     "phone": 3
+     "phone": 2
     },
     "referrers": [
      {
@@ -11844,14 +12015,15 @@
     "2026-12-06": 6,
     "2026-12-07": 6,
     "2026-12-08": 6,
-    "2026-12-09": 6
+    "2026-12-09": 6,
+    "2026-12-10": 6
    },
    "pages_path": "/uptime/",
    "pages_paths": [
     "/uptime/"
    ],
    "pages_url": "https://serbenda.github.io/uptime/",
-   "pushed_at": "2026-12-09T18:50:38Z",
+   "pushed_at": "2026-12-10T20:50:41Z",
    "referrers": [],
    "stars": 0,
    "url": "https://github.com/serbenda/uptime",
@@ -12100,8 +12272,9 @@
   "2026-12-06": 2160,
   "2026-12-07": 2171,
   "2026-12-08": 2172,
-  "2026-12-09": 2342
+  "2026-12-09": 2342,
+  "2026-12-10": 2357
  },
- "updated": "2026-12-09T18:59:48+00:00",
+ "updated": "2026-12-10T20:55:31+00:00",
  "user": "serbenda"
 }
