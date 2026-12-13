@@ -2,11 +2,11 @@
  "gc": {
   "countries": [
    {
-    "count": 375,
+    "count": 334,
     "name": "Spain"
    },
    {
-    "count": 21,
+    "count": 19,
     "name": "United States"
    },
    {
@@ -52,13 +52,13 @@
   ],
   "days": 30,
   "devices": {
-   "computer": 140,
-   "phone": 273
+   "computer": 122,
+   "phone": 248
   },
-  "end": "2026-12-12",
+  "end": "2026-12-13",
   "referrers": [
    {
-    "count": 190,
+    "count": 176,
     "name": "(unknown)"
    },
    {
@@ -70,7 +70,7 @@
     "name": "hucha.bendi.dev"
    },
    {
-    "count": 14,
+    "count": 13,
     "name": "ayudas.bendi.dev"
    },
    {
@@ -78,16 +78,8 @@
     "name": "Google"
    },
    {
-    "count": 4,
-    "name": "com.linkedin.android"
-   },
-   {
-    "count": 4,
-    "name": "hucha.bendi.dev/lupa"
-   },
-   {
     "count": 3,
-    "name": "bing.com"
+    "name": "com.linkedin.android"
    },
    {
     "count": 3,
@@ -100,6 +92,10 @@
    {
     "count": 3,
     "name": "bolsillo.bendi.dev"
+   },
+   {
+    "count": 3,
+    "name": "hucha.bendi.dev/lupa"
    },
    {
     "count": 3,
@@ -136,9 +132,13 @@
    {
     "count": 2,
     "name": "radio.bendi.dev/espectro"
+   },
+   {
+    "count": 1,
+    "name": "lnkd.in"
    }
   ],
-  "start": "2026-11-12"
+  "start": "2026-11-13"
  },
  "goatcounter": "serbenda",
  "repos": {
@@ -344,12 +344,12 @@
    "description": "",
    "gc": {
     "devices": {
-     "computer": 6,
-     "phone": 15
+     "computer": 5,
+     "phone": 10
     },
     "referrers": [
      {
-      "count": 11,
+      "count": 9,
       "name": "(unknown)"
      },
      {
@@ -404,7 +404,8 @@
     "2026-12-09": 57,
     "2026-12-10": 58,
     "2026-12-11": 59,
-    "2026-12-12": 59
+    "2026-12-12": 59,
+    "2026-12-13": 59
    },
    "pages_path": "/alvaros/",
    "pages_paths": [
@@ -455,7 +456,8 @@
     "2026-12-09": 32,
     "2026-12-10": 32,
     "2026-12-11": 33,
-    "2026-12-12": 33
+    "2026-12-12": 33,
+    "2026-12-13": 33
    },
    "pushed_at": "2026-11-07T14:09:34Z",
    "referrers": [],
@@ -934,14 +936,15 @@
     "2026-12-09": 10,
     "2026-12-10": 10,
     "2026-12-11": 10,
-    "2026-12-12": 10
+    "2026-12-12": 10,
+    "2026-12-13": 10
    },
    "pages_path": "/atalaya/",
    "pages_paths": [
     "/atalaya/"
    ],
    "pages_url": "https://serbenda.github.io/atalaya/",
-   "pushed_at": "2026-12-12T09:31:59Z",
+   "pushed_at": "2026-12-13T15:07:34Z",
    "referrers": [
     {
      "count": 2,
@@ -1372,12 +1375,12 @@
    "description": "Find out which public benefits you may be entitled to in Spain. A few questions, step-by-step guidance, no sign-up and nothing leaves your browser.",
    "gc": {
     "devices": {
-     "computer": 4,
-     "phone": 32
+     "computer": 3,
+     "phone": 29
     },
     "referrers": [
      {
-      "count": 12,
+      "count": 11,
       "name": "(unknown)"
      },
      {
@@ -1385,7 +1388,7 @@
       "name": "www.linkedin.com"
      },
      {
-      "count": 4,
+      "count": 3,
       "name": "com.linkedin.android"
      },
      {
@@ -1456,7 +1459,8 @@
     "2026-12-09": 164,
     "2026-12-10": 164,
     "2026-12-11": 164,
-    "2026-12-12": 164
+    "2026-12-12": 164,
+    "2026-12-13": 108
    },
    "pages_path": "/ayudas/",
    "pages_paths": [
@@ -2454,7 +2458,8 @@
     "2026-12-09": 138,
     "2026-12-10": 138,
     "2026-12-11": 138,
-    "2026-12-12": 138
+    "2026-12-12": 138,
+    "2026-12-13": 138
    },
    "pages_path": "/bolsillo/",
    "pages_paths": [
@@ -2922,7 +2927,8 @@
     "2026-12-09": 0,
     "2026-12-10": 0,
     "2026-12-11": 0,
-    "2026-12-12": 0
+    "2026-12-12": 0,
+    "2026-12-13": 0
    },
    "pages_path": "/bsketch/",
    "pages_paths": [
@@ -3329,7 +3335,7 @@
    "gc": {
     "devices": {
      "computer": 2,
-     "phone": 36
+     "phone": 33
     },
     "referrers": [
      {
@@ -3384,7 +3390,8 @@
     "2026-12-09": 41,
     "2026-12-10": 44,
     "2026-12-11": 45,
-    "2026-12-12": 46
+    "2026-12-12": 46,
+    "2026-12-13": 47
    },
    "pages_path": "/chapas/",
    "pages_paths": [
@@ -3435,7 +3442,8 @@
     "2026-12-09": 32,
     "2026-12-10": 34,
     "2026-12-11": 35,
-    "2026-12-12": 36
+    "2026-12-12": 36,
+    "2026-12-13": 36
    },
    "pushed_at": "2026-10-30T12:53:31Z",
    "referrers": [
@@ -4370,7 +4378,7 @@
    "description": "Guía práctica de alimentación para toda la familia: perder peso sin dietas milagro, comer bien de pequeños y rendir entrenando. Basada en fuentes públicas.",
    "gc": {
     "devices": {
-     "computer": 8,
+     "computer": 1,
      "phone": 0
     },
     "referrers": []
@@ -4421,7 +4429,8 @@
     "2026-12-09": 11,
     "2026-12-10": 11,
     "2026-12-11": 11,
-    "2026-12-12": 11
+    "2026-12-12": 11,
+    "2026-12-13": 11
    },
    "pages_path": "/despensa/",
    "pages_paths": [
@@ -4953,7 +4962,8 @@
     "2026-12-09": 25,
     "2026-12-10": 25,
     "2026-12-11": 25,
-    "2026-12-12": 25
+    "2026-12-12": 25,
+    "2026-12-13": 25
    },
    "pages_path": "/dungeons-and-deployments/",
    "pages_paths": [
@@ -5004,7 +5014,8 @@
     "2026-12-09": 13,
     "2026-12-10": 13,
     "2026-12-11": 13,
-    "2026-12-12": 13
+    "2026-12-12": 13,
+    "2026-12-13": 13
    },
    "pushed_at": "2026-10-30T14:03:11Z",
    "referrers": [],
@@ -5996,7 +6007,8 @@
     "2026-12-09": 0,
     "2026-12-10": 0,
     "2026-12-11": 0,
-    "2026-12-12": 0
+    "2026-12-12": 0,
+    "2026-12-13": 0
    },
    "pages_path": "/garabatia/",
    "pages_paths": [
@@ -6618,7 +6630,8 @@
     "2026-12-09": 3,
     "2026-12-10": 3,
     "2026-12-11": 3,
-    "2026-12-12": 3
+    "2026-12-12": 3,
+    "2026-12-13": 3
    },
    "pages_path": "/hemiciclo-fighters/",
    "pages_paths": [
@@ -6669,7 +6682,8 @@
     "2026-12-09": 2,
     "2026-12-10": 2,
     "2026-12-11": 2,
-    "2026-12-12": 2
+    "2026-12-12": 2,
+    "2026-12-13": 2
    },
    "pushed_at": "2026-10-30T12:52:52Z",
    "referrers": [
@@ -7139,11 +7153,11 @@
    "gc": {
     "devices": {
      "computer": 26,
-     "phone": 54
+     "phone": 55
     },
     "referrers": [
      {
-      "count": 37,
+      "count": 38,
       "name": "(unknown)"
      },
      {
@@ -7155,12 +7169,12 @@
       "name": "www.linkedin.com"
      },
      {
-      "count": 4,
-      "name": "hucha.bendi.dev/lupa"
+      "count": 3,
+      "name": "chatgpt.com"
      },
      {
       "count": 3,
-      "name": "chatgpt.com"
+      "name": "hucha.bendi.dev/lupa"
      },
      {
       "count": 3,
@@ -7230,7 +7244,8 @@
     "2026-12-09": 1380,
     "2026-12-10": 1385,
     "2026-12-11": 1386,
-    "2026-12-12": 1388
+    "2026-12-12": 1388,
+    "2026-12-13": 1390
    },
    "pages_path": "/hucha/",
    "pages_paths": [
@@ -7757,7 +7772,8 @@
     "2026-12-09": 9,
     "2026-12-10": 9,
     "2026-12-11": 9,
-    "2026-12-12": 9
+    "2026-12-12": 9,
+    "2026-12-13": 9
    },
    "pages_path": "/marquesina/",
    "pages_paths": [
@@ -8482,12 +8498,7 @@
      "computer": 0,
      "phone": 1
     },
-    "referrers": [
-     {
-      "count": 1,
-      "name": "(unknown)"
-     }
-    ]
+    "referrers": []
    },
    "language": "JavaScript",
    "pages": true,
@@ -8535,7 +8546,8 @@
     "2026-12-09": 1,
     "2026-12-10": 1,
     "2026-12-11": 1,
-    "2026-12-12": 1
+    "2026-12-12": 1,
+    "2026-12-13": 1
    },
    "pages_path": "/punchclock/",
    "pages_paths": [
@@ -9029,7 +9041,8 @@
     "2026-12-09": 78,
     "2026-12-10": 78,
     "2026-12-11": 78,
-    "2026-12-12": 78
+    "2026-12-12": 78,
+    "2026-12-13": 78
    },
    "pages_path": "/radio/",
    "pages_paths": [
@@ -9507,7 +9520,7 @@
    "gc": {
     "devices": {
      "computer": 1,
-     "phone": 3
+     "phone": 2
     },
     "referrers": [
      {
@@ -9562,7 +9575,8 @@
     "2026-12-09": 11,
     "2026-12-10": 11,
     "2026-12-11": 11,
-    "2026-12-12": 11
+    "2026-12-12": 11,
+    "2026-12-13": 11
    },
    "pages_path": "/school-rush/",
    "pages_paths": [
@@ -9613,7 +9627,8 @@
     "2026-12-09": 9,
     "2026-12-10": 9,
     "2026-12-11": 9,
-    "2026-12-12": 9
+    "2026-12-12": 9,
+    "2026-12-13": 9
    },
    "pushed_at": "2026-11-07T09:17:48Z",
    "referrers": [],
@@ -10135,14 +10150,15 @@
     "2026-12-09": 0,
     "2026-12-10": 0,
     "2026-12-11": 0,
-    "2026-12-12": 0
+    "2026-12-12": 0,
+    "2026-12-13": 0
    },
    "pages_path": "/serbenda/",
    "pages_paths": [
     "/serbenda/"
    ],
    "pages_url": "https://serbenda.github.io/serbenda/",
-   "pushed_at": "2026-12-11T22:01:43Z",
+   "pushed_at": "2026-12-12T20:47:11Z",
    "referrers": [],
    "stars": 0,
    "url": "https://github.com/serbenda/serbenda",
@@ -10658,7 +10674,8 @@
     "2026-12-09": 209,
     "2026-12-10": 209,
     "2026-12-11": 209,
-    "2026-12-12": 209
+    "2026-12-12": 209,
+    "2026-12-13": 0
    },
    "pages_path": "/",
    "pages_paths": [
@@ -11141,7 +11158,8 @@
     "2026-12-09": 0,
     "2026-12-10": 0,
     "2026-12-11": 0,
-    "2026-12-12": 0
+    "2026-12-12": 0,
+    "2026-12-13": 0
    },
    "pages_path": "/snowlog/",
    "pages_paths": [
@@ -11618,7 +11636,8 @@
     "2026-12-09": 3,
     "2026-12-10": 3,
     "2026-12-11": 3,
-    "2026-12-12": 3
+    "2026-12-12": 3,
+    "2026-12-13": 3
    },
    "pages_path": "/stand-up/",
    "pages_paths": [
@@ -12091,16 +12110,7 @@
      "computer": 2,
      "phone": 7
     },
-    "referrers": [
-     {
-      "count": 4,
-      "name": "(unknown)"
-     },
-     {
-      "count": 2,
-      "name": "bing.com"
-     }
-    ]
+    "referrers": []
    },
    "language": "JavaScript",
    "pages": true,
@@ -12148,7 +12158,8 @@
     "2026-12-09": 38,
     "2026-12-10": 38,
     "2026-12-11": 38,
-    "2026-12-12": 38
+    "2026-12-12": 38,
+    "2026-12-13": 38
    },
    "pages_path": "/story-reader/",
    "pages_paths": [
@@ -12199,7 +12210,8 @@
     "2026-12-09": 18,
     "2026-12-10": 18,
     "2026-12-11": 18,
-    "2026-12-12": 18
+    "2026-12-12": 18,
+    "2026-12-13": 18
    },
    "pushed_at": "2026-11-01T20:37:20Z",
    "referrers": [],
@@ -12655,11 +12667,11 @@
    "gc": {
     "devices": {
      "computer": 3,
-     "phone": 2
+     "phone": 1
     },
     "referrers": [
      {
-      "count": 4,
+      "count": 1,
       "name": "(unknown)"
      }
     ]
@@ -12710,14 +12722,15 @@
     "2026-12-09": 6,
     "2026-12-10": 6,
     "2026-12-11": 6,
-    "2026-12-12": 6
+    "2026-12-12": 6,
+    "2026-12-13": 6
    },
    "pages_path": "/uptime/",
    "pages_paths": [
     "/uptime/"
    ],
    "pages_url": "https://serbenda.github.io/uptime/",
-   "pushed_at": "2026-12-12T20:40:39Z",
+   "pushed_at": "2026-12-13T19:50:39Z",
    "referrers": [],
    "stars": 0,
    "url": "https://github.com/serbenda/uptime",
@@ -12981,8 +12994,9 @@
   "2026-12-09": 2184,
   "2026-12-10": 2193,
   "2026-12-11": 2196,
-  "2026-12-12": 2199
+  "2026-12-12": 2199,
+  "2026-12-13": 2370
  },
- "updated": "2026-12-12T20:45:55+00:00",
+ "updated": "2026-12-13T19:58:06+00:00",
  "user": "serbenda"
 }
