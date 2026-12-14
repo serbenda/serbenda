@@ -2,11 +2,11 @@
  "gc": {
   "countries": [
    {
-    "count": 334,
+    "count": 315,
     "name": "Spain"
    },
    {
-    "count": 19,
+    "count": 12,
     "name": "United States"
    },
    {
@@ -47,18 +47,18 @@
    },
    {
     "count": 1,
-    "name": "Romania"
+    "name": "Taiwan"
    }
   ],
   "days": 30,
   "devices": {
-   "computer": 122,
-   "phone": 248
+   "computer": 105,
+   "phone": 237
   },
-  "end": "2026-12-13",
+  "end": "2026-12-14",
   "referrers": [
    {
-    "count": 176,
+    "count": 166,
     "name": "(unknown)"
    },
    {
@@ -66,15 +66,15 @@
     "name": "www.linkedin.com"
    },
    {
-    "count": 14,
-    "name": "hucha.bendi.dev"
-   },
-   {
     "count": 13,
     "name": "ayudas.bendi.dev"
    },
    {
-    "count": 9,
+    "count": 12,
+    "name": "hucha.bendi.dev"
+   },
+   {
+    "count": 7,
     "name": "Google"
    },
    {
@@ -88,10 +88,6 @@
    {
     "count": 3,
     "name": "chatgpt.com"
-   },
-   {
-    "count": 3,
-    "name": "bolsillo.bendi.dev"
    },
    {
     "count": 3,
@@ -119,6 +115,10 @@
    },
    {
     "count": 2,
+    "name": "bolsillo.bendi.dev"
+   },
+   {
+    "count": 2,
     "name": "hucha.bendi.dev/quien-gasta"
    },
    {
@@ -138,7 +138,7 @@
     "name": "lnkd.in"
    }
   ],
-  "start": "2026-11-13"
+  "start": "2026-11-14"
  },
  "goatcounter": "serbenda",
  "repos": {
@@ -339,17 +339,25 @@
     "2026-12-11": [
      22,
      8
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    },
    "description": "",
    "gc": {
     "devices": {
-     "computer": 5,
-     "phone": 10
+     "computer": 4,
+     "phone": 7
     },
     "referrers": [
      {
-      "count": 9,
+      "count": 7,
       "name": "(unknown)"
      },
      {
@@ -405,7 +413,8 @@
     "2026-12-10": 58,
     "2026-12-11": 59,
     "2026-12-12": 59,
-    "2026-12-13": 59
+    "2026-12-13": 59,
+    "2026-12-14": 59
    },
    "pages_path": "/alvaros/",
    "pages_paths": [
@@ -457,7 +466,8 @@
     "2026-12-10": 32,
     "2026-12-11": 33,
     "2026-12-12": 33,
-    "2026-12-13": 33
+    "2026-12-13": 33,
+    "2026-12-14": 33
    },
    "pushed_at": "2026-11-07T14:09:34Z",
    "referrers": [],
@@ -659,6 +669,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     1,
+     1
     ]
    }
   },
@@ -875,6 +893,14 @@
     "2026-12-11": [
      13,
      7
+    ],
+    "2026-12-12": [
+     2,
+     2
+    ],
+    "2026-12-13": [
+     4,
+     3
     ]
    },
    "description": "Visor de la situación mundial: mapa en tiempo real con conflictos, noticias y catástrofes naturales, y un nivel de alerta por país que detecta cuándo algo se está calentando.",
@@ -937,14 +963,15 @@
     "2026-12-10": 10,
     "2026-12-11": 10,
     "2026-12-12": 10,
-    "2026-12-13": 10
+    "2026-12-13": 10,
+    "2026-12-14": 10
    },
    "pages_path": "/atalaya/",
    "pages_paths": [
     "/atalaya/"
    ],
    "pages_url": "https://serbenda.github.io/atalaya/",
-   "pushed_at": "2026-12-13T15:07:34Z",
+   "pushed_at": "2026-12-14T05:42:01Z",
    "referrers": [
     {
      "count": 2,
@@ -1166,6 +1193,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -1370,6 +1405,14 @@
     "2026-12-11": [
      25,
      9
+    ],
+    "2026-12-12": [
+     1,
+     1
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    },
    "description": "Find out which public benefits you may be entitled to in Spain. A few questions, step-by-step guidance, no sign-up and nothing leaves your browser.",
@@ -1406,10 +1449,6 @@
      {
       "count": 1,
       "name": "ayudas.bendi.dev"
-     },
-     {
-      "count": 1,
-      "name": "ayudas.bendi.dev/en"
      }
     ]
    },
@@ -1460,7 +1499,8 @@
     "2026-12-10": 164,
     "2026-12-11": 164,
     "2026-12-12": 164,
-    "2026-12-13": 108
+    "2026-12-13": 108,
+    "2026-12-14": 108
    },
    "pages_path": "/ayudas/",
    "pages_paths": [
@@ -1669,6 +1709,14 @@
      0
     ],
     "2026-12-11": [
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
      0,
      0
     ]
@@ -1903,6 +1951,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     1,
+     1
+    ],
+    "2026-12-13": [
+     1,
+     1
     ]
    },
    "description": "A Python tool designed to extract transaction data from Bankinter VISA card statements in PDF format and convert it into a structured CSV file for easy analysis.",
@@ -2141,6 +2197,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -2369,6 +2433,14 @@
     "2026-12-11": [
      1,
      1
+    ],
+    "2026-12-12": [
+     2,
+     2
+    ],
+    "2026-12-13": [
+     2,
+     1
     ]
    },
    "description": "Precio de la luz hora a hora, gasolineras más baratas y simulador de hipoteca con datos públicos de España.",
@@ -2379,11 +2451,11 @@
     },
     "referrers": [
      {
-      "count": 3,
+      "count": 2,
       "name": "bolsillo.bendi.dev"
      },
      {
-      "count": 2,
+      "count": 1,
       "name": "(unknown)"
      },
      {
@@ -2459,7 +2531,8 @@
     "2026-12-10": 138,
     "2026-12-11": 138,
     "2026-12-12": 138,
-    "2026-12-13": 138
+    "2026-12-13": 138,
+    "2026-12-14": 138
    },
    "pages_path": "/bolsillo/",
    "pages_paths": [
@@ -2715,6 +2788,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -2871,6 +2952,14 @@
     "2026-12-11": [
      84,
      13
+    ],
+    "2026-12-12": [
+     20,
+     6
+    ],
+    "2026-12-13": [
+     3,
+     1
     ]
    },
    "description": "",
@@ -2928,14 +3017,15 @@
     "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 0,
-    "2026-12-13": 0
+    "2026-12-13": 0,
+    "2026-12-14": 0
    },
    "pages_path": "/bsketch/",
    "pages_paths": [
     "/bsketch/"
    ],
    "pages_url": "https://serbenda.github.io/bsketch/",
-   "pushed_at": "2026-12-10T13:53:22Z",
+   "pushed_at": "2026-12-14T14:46:41Z",
    "referrers": [
     {
      "count": 12,
@@ -3095,6 +3185,14 @@
      1
     ],
     "2026-12-11": [
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
      0,
      0
     ]
@@ -3329,12 +3427,20 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    },
    "description": "Juego de chapas de los 80: la vuelta ciclista por turnos, para jugar en el móvil o la tablet. Hecho para jugar con mis hijas.",
    "gc": {
     "devices": {
-     "computer": 2,
+     "computer": 1,
      "phone": 33
     },
     "referrers": [
@@ -3391,7 +3497,8 @@
     "2026-12-10": 44,
     "2026-12-11": 45,
     "2026-12-12": 46,
-    "2026-12-13": 47
+    "2026-12-13": 47,
+    "2026-12-14": 47
    },
    "pages_path": "/chapas/",
    "pages_paths": [
@@ -3443,7 +3550,8 @@
     "2026-12-10": 34,
     "2026-12-11": 35,
     "2026-12-12": 36,
-    "2026-12-13": 36
+    "2026-12-13": 36,
+    "2026-12-14": 36
    },
    "pushed_at": "2026-10-30T12:53:31Z",
    "referrers": [
@@ -3683,6 +3791,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -3915,6 +4031,14 @@
     "2026-12-11": [
      1,
      1
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    },
    "description": "Aventura de 8 bits con vista cenital: un dev con su teclado y su Escudo de IaC recorre las Catacumbas de Sistemas, consigue la Terminal SSH y la primera página del Grimorio de la Definition of Done. HTML5 + canvas, sin dependencias.",
@@ -4153,6 +4277,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -4373,12 +4505,20 @@
     "2026-12-11": [
      2,
      2
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     1,
+     1
     ]
    },
    "description": "Guía práctica de alimentación para toda la familia: perder peso sin dietas milagro, comer bien de pequeños y rendir entrenando. Basada en fuentes públicas.",
    "gc": {
     "devices": {
-     "computer": 1,
+     "computer": 0,
      "phone": 0
     },
     "referrers": []
@@ -4430,7 +4570,8 @@
     "2026-12-10": 11,
     "2026-12-11": 11,
     "2026-12-12": 11,
-    "2026-12-13": 11
+    "2026-12-13": 11,
+    "2026-12-14": 11
    },
    "pages_path": "/despensa/",
    "pages_paths": [
@@ -4665,6 +4806,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -4897,12 +5046,20 @@
     "2026-12-11": [
      1,
      1
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    },
    "description": "Beat 'em up de fantasía en pixel art: cuatro héroes del equipo de desarrollo, solos o en cooperativo, cruzan las catacumbas del CPD, las cuevas del Mainframe y la nube. Sin dependencias, funciona en el navegador y en el móvil.",
    "gc": {
     "devices": {
-     "computer": 3,
+     "computer": 2,
      "phone": 3
     },
     "referrers": [
@@ -4963,7 +5120,8 @@
     "2026-12-10": 25,
     "2026-12-11": 25,
     "2026-12-12": 25,
-    "2026-12-13": 25
+    "2026-12-13": 25,
+    "2026-12-14": 25
    },
    "pages_path": "/dungeons-and-deployments/",
    "pages_paths": [
@@ -5015,7 +5173,8 @@
     "2026-12-10": 13,
     "2026-12-11": 13,
     "2026-12-12": 13,
-    "2026-12-13": 13
+    "2026-12-13": 13,
+    "2026-12-14": 13
    },
    "pushed_at": "2026-10-30T14:03:11Z",
    "referrers": [],
@@ -5247,6 +5406,14 @@
      0
     ],
     "2026-12-11": [
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
      0,
      0
     ]
@@ -5481,6 +5648,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     4,
+     4
     ]
    },
    "description": "This repository is for academic purposes and belongs to Roberto Gonzalez Rey and Sergio Santiago Bendaña Quesada. It is part of a final project for the Master of Blockchain program at the European University of Madrid (UEM). The code contained in this repository is not intended for commercial use and is solely for educational and research purposes.",
@@ -5719,6 +5894,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -5795,13 +5978,21 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     1,
+     1
+    ],
+    "2026-12-13": [
+     2,
+     2
     ]
    },
    "description": "",
    "language": "JavaScript",
    "pages": false,
    "pages_hits": {},
-   "pushed_at": "2026-12-07T19:39:05Z",
+   "pushed_at": "2026-12-14T03:56:40Z",
    "referrers": [
     {
      "count": 1,
@@ -5883,6 +6074,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -5951,6 +6150,14 @@
     "2026-12-11": [
      28,
      16
+    ],
+    "2026-12-12": [
+     4,
+     3
+    ],
+    "2026-12-13": [
+     5,
+     4
     ]
    },
    "description": "",
@@ -6008,7 +6215,8 @@
     "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 0,
-    "2026-12-13": 0
+    "2026-12-13": 0,
+    "2026-12-14": 0
    },
    "pages_path": "/garabatia/",
    "pages_paths": [
@@ -6021,7 +6229,7 @@
     "/garabatia/legal.html"
    ],
    "pages_url": "https://garabatia.com/",
-   "pushed_at": "2026-12-10T11:26:23Z",
+   "pushed_at": "2026-12-14T08:07:32Z",
    "referrers": [
     {
      "count": 7,
@@ -6093,6 +6301,14 @@
      4
     ],
     "2026-12-11": [
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
      0,
      0
     ]
@@ -6183,6 +6399,14 @@
     "2026-12-11": [
      4,
      4
+    ],
+    "2026-12-12": [
+     4,
+     3
+    ],
+    "2026-12-13": [
+     23,
+     11
     ]
    },
    "description": "",
@@ -6243,7 +6467,7 @@
     "/garabatos/"
    ],
    "pages_url": "https://serbenda.github.io/garabatos/",
-   "pushed_at": "2026-12-10T10:30:59Z",
+   "pushed_at": "2026-12-14T18:57:20Z",
    "referrers": [
     {
      "count": 9,
@@ -6335,6 +6559,14 @@
      2
     ],
     "2026-12-11": [
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
      0,
      0
     ]
@@ -6569,6 +6801,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     1,
+     1
     ]
    },
    "description": "Juego de lucha 2D estilo recreativa de los 90 con políticos ficticios. HTML + JS, sin dependencias.",
@@ -6631,7 +6871,8 @@
     "2026-12-10": 3,
     "2026-12-11": 3,
     "2026-12-12": 3,
-    "2026-12-13": 3
+    "2026-12-13": 3,
+    "2026-12-14": 3
    },
    "pages_path": "/hemiciclo-fighters/",
    "pages_paths": [
@@ -6683,7 +6924,8 @@
     "2026-12-10": 2,
     "2026-12-11": 2,
     "2026-12-12": 2,
-    "2026-12-13": 2
+    "2026-12-13": 2,
+    "2026-12-14": 2
    },
    "pushed_at": "2026-10-30T12:52:52Z",
    "referrers": [
@@ -6923,6 +7165,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -7147,21 +7397,29 @@
     "2026-12-11": [
      1,
      1
+    ],
+    "2026-12-12": [
+     1,
+     1
+    ],
+    "2026-12-13": [
+     1,
+     1
     ]
    },
    "description": "Dónde va el dinero público en España, explicado claro. Datos oficiales actualizados automáticamente.",
    "gc": {
     "devices": {
      "computer": 26,
-     "phone": 55
+     "phone": 53
     },
     "referrers": [
      {
-      "count": 38,
+      "count": 35,
       "name": "(unknown)"
      },
      {
-      "count": 14,
+      "count": 12,
       "name": "hucha.bendi.dev"
      },
      {
@@ -7245,7 +7503,8 @@
     "2026-12-10": 1385,
     "2026-12-11": 1386,
     "2026-12-12": 1388,
-    "2026-12-13": 1390
+    "2026-12-13": 1390,
+    "2026-12-14": 1391
    },
    "pages_path": "/hucha/",
    "pages_paths": [
@@ -7487,6 +7746,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -7711,6 +7978,14 @@
     "2026-12-11": [
      2,
      1
+    ],
+    "2026-12-12": [
+     4,
+     1
+    ],
+    "2026-12-13": [
+     2,
+     1
     ]
    },
    "description": "Mapa en tiempo real de los autobuses de EMT Madrid que llegan a tus paradas: dónde están, cuánto les falta y si te da tiempo a salir.",
@@ -7773,7 +8048,8 @@
     "2026-12-10": 9,
     "2026-12-11": 9,
     "2026-12-12": 9,
-    "2026-12-13": 9
+    "2026-12-13": 9,
+    "2026-12-14": 9
    },
    "pages_path": "/marquesina/",
    "pages_paths": [
@@ -8004,6 +8280,14 @@
     "2026-12-11": [
      1,
      1
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -8156,6 +8440,14 @@
     "2026-12-11": [
      48,
      8
+    ],
+    "2026-12-12": [
+     3,
+     2
+    ],
+    "2026-12-13": [
+     3,
+     1
     ]
    },
    "description": "A Claude Code template for any new project: a sandboxed agent behind a guard hook, git hooks and CI (Gitleaks, Semgrep, OSV-Scanner), with light and full modes for any stack.",
@@ -8312,6 +8604,14 @@
      0
     ],
     "2026-12-11": [
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
      0,
      0
     ]
@@ -8490,13 +8790,21 @@
     "2026-12-11": [
      29,
      10
+    ],
+    "2026-12-12": [
+     3,
+     2
+    ],
+    "2026-12-13": [
+     2,
+     2
     ]
    },
    "description": "",
    "gc": {
     "devices": {
      "computer": 0,
-     "phone": 1
+     "phone": 0
     },
     "referrers": []
    },
@@ -8547,14 +8855,15 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-12": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-14": 1
    },
    "pages_path": "/punchclock/",
    "pages_paths": [
     "/punchclock/"
    ],
    "pages_url": "https://serbenda.github.io/punchclock/",
-   "pushed_at": "2026-12-07T12:46:37Z",
+   "pushed_at": "2026-12-14T12:46:23Z",
    "referrers": [
     {
      "count": 3,
@@ -8734,6 +9043,14 @@
      0
     ],
     "2026-12-11": [
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
      0,
      0
     ]
@@ -8956,17 +9273,25 @@
     "2026-12-11": [
      1,
      1
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     1,
+     1
     ]
    },
    "description": "Iniciación a la radioafición: escucha estaciones de todo el mundo, aprende cómo funciona y da tus primeros pasos como radioaficionado.",
    "gc": {
     "devices": {
      "computer": 14,
-     "phone": 3
+     "phone": 4
     },
     "referrers": [
      {
-      "count": 5,
+      "count": 6,
       "name": "(unknown)"
      },
      {
@@ -9042,7 +9367,8 @@
     "2026-12-10": 78,
     "2026-12-11": 78,
     "2026-12-12": 78,
-    "2026-12-13": 78
+    "2026-12-13": 78,
+    "2026-12-14": 79
    },
    "pages_path": "/radio/",
    "pages_paths": [
@@ -9282,6 +9608,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -9514,12 +9848,20 @@
     "2026-12-11": [
      3,
      3
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    },
    "description": "Despierta, desayuna, asea, viste y esquiva el tráfico: ¡lleva a los peques al cole antes de la campana! 🏫⏰",
    "gc": {
     "devices": {
-     "computer": 1,
+     "computer": 0,
      "phone": 2
     },
     "referrers": [
@@ -9576,7 +9918,8 @@
     "2026-12-10": 11,
     "2026-12-11": 11,
     "2026-12-12": 11,
-    "2026-12-13": 11
+    "2026-12-13": 11,
+    "2026-12-14": 11
    },
    "pages_path": "/school-rush/",
    "pages_paths": [
@@ -9628,7 +9971,8 @@
     "2026-12-10": 9,
     "2026-12-11": 9,
     "2026-12-12": 9,
-    "2026-12-13": 9
+    "2026-12-13": 9,
+    "2026-12-14": 9
    },
    "pushed_at": "2026-11-07T09:17:48Z",
    "referrers": [],
@@ -9860,6 +10204,14 @@
      0
     ],
     "2026-12-11": [
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
      0,
      0
     ]
@@ -10094,6 +10446,14 @@
     "2026-12-11": [
      15,
      11
+    ],
+    "2026-12-12": [
+     12,
+     8
+    ],
+    "2026-12-13": [
+     22,
+     13
     ]
    },
    "description": "Config files for my GitHub profile.",
@@ -10151,14 +10511,15 @@
     "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 0,
-    "2026-12-13": 0
+    "2026-12-13": 0,
+    "2026-12-14": 0
    },
    "pages_path": "/serbenda/",
    "pages_paths": [
     "/serbenda/"
    ],
    "pages_url": "https://serbenda.github.io/serbenda/",
-   "pushed_at": "2026-12-12T20:47:11Z",
+   "pushed_at": "2026-12-13T20:00:08Z",
    "referrers": [],
    "stars": 0,
    "url": "https://github.com/serbenda/serbenda",
@@ -10390,6 +10751,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -10618,6 +10987,14 @@
     "2026-12-11": [
      2,
      2
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    },
    "description": "Bendi’s personal site: about me, an arcade zone with my games and their visits · bendi.dev",
@@ -10675,7 +11052,8 @@
     "2026-12-10": 209,
     "2026-12-11": 209,
     "2026-12-12": 209,
-    "2026-12-13": 0
+    "2026-12-13": 0,
+    "2026-12-14": 0
    },
    "pages_path": "/",
    "pages_paths": [
@@ -10914,6 +11292,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -11102,6 +11488,14 @@
     "2026-12-11": [
      57,
      11
+    ],
+    "2026-12-12": [
+     1,
+     1
+    ],
+    "2026-12-13": [
+     2,
+     1
     ]
    },
    "description": "",
@@ -11159,14 +11553,15 @@
     "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 0,
-    "2026-12-13": 0
+    "2026-12-13": 0,
+    "2026-12-14": 0
    },
    "pages_path": "/snowlog/",
    "pages_paths": [
     "/snowlog/"
    ],
    "pages_url": "https://serbenda.github.io/snowlog/",
-   "pushed_at": "2026-12-10T14:03:02Z",
+   "pushed_at": "2026-12-14T10:10:07Z",
    "referrers": [
     {
      "count": 3,
@@ -11358,6 +11753,14 @@
      1
     ],
     "2026-12-11": [
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
      0,
      0
     ]
@@ -11580,6 +11983,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    },
    "description": "Inglés de A1 a C1 para todos: día a día, entrevistas, reuniones, temas técnicos y expresiones reales. Lectura fácil, audio en cada frase y a tu ritmo, también pensado para personas con dislexia.",
@@ -11637,7 +12048,8 @@
     "2026-12-10": 3,
     "2026-12-11": 3,
     "2026-12-12": 3,
-    "2026-12-13": 3
+    "2026-12-13": 3,
+    "2026-12-14": 3
    },
    "pages_path": "/stand-up/",
    "pages_paths": [
@@ -11868,6 +12280,14 @@
      0
     ],
     "2026-12-11": [
+     0,
+     0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
      0,
      0
     ]
@@ -12102,13 +12522,21 @@
     "2026-12-11": [
      1,
      1
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    },
    "description": "Cuentos interactivos para leer en voz alta, pensados para la dislexia: pistas al azar, 4 niveles y reconocimiento de voz.",
    "gc": {
     "devices": {
-     "computer": 2,
-     "phone": 7
+     "computer": 1,
+     "phone": 2
     },
     "referrers": []
    },
@@ -12159,7 +12587,8 @@
     "2026-12-10": 38,
     "2026-12-11": 38,
     "2026-12-12": 38,
-    "2026-12-13": 38
+    "2026-12-13": 38,
+    "2026-12-14": 38
    },
    "pages_path": "/story-reader/",
    "pages_paths": [
@@ -12211,7 +12640,8 @@
     "2026-12-10": 18,
     "2026-12-11": 18,
     "2026-12-12": 18,
-    "2026-12-13": 18
+    "2026-12-13": 18,
+    "2026-12-14": 18
    },
    "pushed_at": "2026-11-01T20:37:20Z",
    "referrers": [],
@@ -12445,6 +12875,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   },
@@ -12661,12 +13099,20 @@
     "2026-12-11": [
      978,
      287
+    ],
+    "2026-12-12": [
+     877,
+     245
+    ],
+    "2026-12-13": [
+     946,
+     251
     ]
    },
    "description": "Real-time status of the IT services we use every day: GitHub, Microsoft 365, Azure, Red Hat, Google Cloud, AWS, Cloudflare, and more. Track incidents, scheduled maintenance, and service outages—all in one dashboard.",
    "gc": {
     "devices": {
-     "computer": 3,
+     "computer": 1,
      "phone": 1
     },
     "referrers": [
@@ -12723,14 +13169,15 @@
     "2026-12-10": 6,
     "2026-12-11": 6,
     "2026-12-12": 6,
-    "2026-12-13": 6
+    "2026-12-13": 6,
+    "2026-12-14": 6
    },
    "pages_path": "/uptime/",
    "pages_paths": [
     "/uptime/"
    ],
    "pages_url": "https://serbenda.github.io/uptime/",
-   "pushed_at": "2026-12-13T19:50:39Z",
+   "pushed_at": "2026-12-14T22:40:40Z",
    "referrers": [],
    "stars": 0,
    "url": "https://github.com/serbenda/uptime",
@@ -12946,6 +13393,14 @@
     "2026-12-11": [
      0,
      0
+    ],
+    "2026-12-12": [
+     0,
+     0
+    ],
+    "2026-12-13": [
+     0,
+     0
     ]
    }
   }
@@ -12995,8 +13450,9 @@
   "2026-12-10": 2193,
   "2026-12-11": 2196,
   "2026-12-12": 2199,
-  "2026-12-13": 2370
+  "2026-12-13": 2370,
+  "2026-12-14": 2372
  },
- "updated": "2026-12-13T19:58:06+00:00",
+ "updated": "2026-12-14T22:44:52+00:00",
  "user": "serbenda"
 }
