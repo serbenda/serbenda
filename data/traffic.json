@@ -2,12 +2,16 @@
  "gc": {
   "countries": [
    {
-    "count": 256,
+    "count": 239,
     "name": "Spain"
    },
    {
     "count": 6,
     "name": "United States"
+   },
+   {
+    "count": 1,
+    "name": "Canada"
    },
    {
     "count": 1,
@@ -36,30 +40,34 @@
   ],
   "days": 30,
   "devices": {
-   "computer": 82,
-   "phone": 186
+   "computer": 81,
+   "phone": 171
   },
-  "end": "2026-12-23",
+  "end": "2026-12-24",
   "referrers": [
    {
     "count": 136,
     "name": "(unknown)"
    },
    {
-    "count": 9,
+    "count": 8,
     "name": "hucha.bendi.dev"
    },
    {
-    "count": 5,
+    "count": 4,
+    "name": "ayudas.bendi.dev"
+   },
+   {
+    "count": 3,
     "name": "Google"
    },
    {
-    "count": 5,
-    "name": "www.linkedin.com"
+    "count": 3,
+    "name": "github.com"
    },
    {
-    "count": 5,
-    "name": "ayudas.bendi.dev"
+    "count": 3,
+    "name": "www.linkedin.com"
    },
    {
     "count": 3,
@@ -83,10 +91,6 @@
    },
    {
     "count": 2,
-    "name": "hucha.bendi.dev/a-donde-va"
-   },
-   {
-    "count": 2,
     "name": "radio.bendi.dev/entender"
    },
    {
@@ -96,10 +100,6 @@
    {
     "count": 2,
     "name": "ayudas.bendi.dev/catalogo"
-   },
-   {
-    "count": 1,
-    "name": "github.com"
    },
    {
     "count": 1,
@@ -120,9 +120,13 @@
    {
     "count": 1,
     "name": "bolsillo.bendi.dev/compra"
+   },
+   {
+    "count": 1,
+    "name": "bolsillo.bendi.dev/luz"
    }
   ],
-  "start": "2026-11-23"
+  "start": "2026-11-24"
  },
  "goatcounter": "serbenda",
  "repos": {
@@ -373,7 +377,7 @@
    "gc": {
     "devices": {
      "computer": 3,
-     "phone": 6
+     "phone": 5
     },
     "referrers": [
      {
@@ -443,7 +447,8 @@
     "2026-12-20": 59,
     "2026-12-21": 59,
     "2026-12-22": 59,
-    "2026-12-23": 59
+    "2026-12-23": 59,
+    "2026-12-24": 59
    },
    "pages_path": "/alvaros/",
    "pages_paths": [
@@ -505,7 +510,8 @@
     "2026-12-20": 33,
     "2026-12-21": 33,
     "2026-12-22": 33,
-    "2026-12-23": 33
+    "2026-12-23": 33,
+    "2026-12-24": 33
    },
    "pushed_at": "2026-11-07T14:09:34Z",
    "referrers": [],
@@ -1017,7 +1023,7 @@
    "gc": {
     "devices": {
      "computer": 2,
-     "phone": 4
+     "phone": 3
     },
     "referrers": [
      {
@@ -1083,14 +1089,15 @@
     "2026-12-20": 10,
     "2026-12-21": 10,
     "2026-12-22": 10,
-    "2026-12-23": 11
+    "2026-12-23": 11,
+    "2026-12-24": 11
    },
    "pages_path": "/atalaya/",
    "pages_paths": [
     "/atalaya/"
    ],
    "pages_url": "https://serbenda.github.io/atalaya/",
-   "pushed_at": "2026-12-23T07:51:04Z",
+   "pushed_at": "2026-12-24T08:47:24Z",
    "referrers": [],
    "stars": 0,
    "url": "https://github.com/serbenda/atalaya",
@@ -1604,11 +1611,11 @@
    "gc": {
     "devices": {
      "computer": 1,
-     "phone": 6
+     "phone": 3
     },
     "referrers": [
      {
-      "count": 3,
+      "count": 1,
       "name": "(unknown)"
      },
      {
@@ -1678,7 +1685,8 @@
     "2026-12-20": 166,
     "2026-12-21": 166,
     "2026-12-22": 166,
-    "2026-12-23": 108
+    "2026-12-23": 108,
+    "2026-12-24": 108
    },
    "pages_path": "/ayudas/",
    "pages_paths": [
@@ -2863,7 +2871,8 @@
     "2026-12-20": 138,
     "2026-12-21": 138,
     "2026-12-22": 138,
-    "2026-12-23": 138
+    "2026-12-23": 138,
+    "2026-12-24": 138
    },
    "pages_path": "/bolsillo/",
    "pages_paths": [
@@ -3363,6 +3372,10 @@
     "2026-12-22": [
      29,
      9
+    ],
+    "2026-12-23": [
+     2,
+     1
     ]
    },
    "description": "",
@@ -3430,17 +3443,18 @@
     "2026-12-20": 0,
     "2026-12-21": 0,
     "2026-12-22": 0,
-    "2026-12-23": 0
+    "2026-12-23": 0,
+    "2026-12-24": 0
    },
    "pages_path": "/bsketch/",
    "pages_paths": [
     "/bsketch/"
    ],
    "pages_url": "https://serbenda.github.io/bsketch/",
-   "pushed_at": "2026-12-21T20:22:25Z",
+   "pushed_at": "2026-12-24T11:45:05Z",
    "referrers": [
     {
-     "count": 5,
+     "count": 4,
      "referrer": "github.com",
      "uniques": 1
     }
@@ -3641,6 +3655,10 @@
      1
     ],
     "2026-12-22": [
+     0,
+     0
+    ],
+    "2026-12-23": [
      0,
      0
     ]
@@ -3924,13 +3942,17 @@
    "description": "Juego de chapas de los 80: la vuelta ciclista por turnos, para jugar en el móvil o la tablet. Hecho para jugar con mis hijas.",
    "gc": {
     "devices": {
-     "computer": 1,
+     "computer": 2,
      "phone": 32
     },
     "referrers": [
      {
       "count": 28,
       "name": "(unknown)"
+     },
+     {
+      "count": 1,
+      "name": "github.com"
      }
     ]
    },
@@ -3991,7 +4013,8 @@
     "2026-12-20": 49,
     "2026-12-21": 50,
     "2026-12-22": 50,
-    "2026-12-23": 51
+    "2026-12-23": 51,
+    "2026-12-24": 52
    },
    "pages_path": "/chapas/",
    "pages_paths": [
@@ -4053,7 +4076,8 @@
     "2026-12-20": 38,
     "2026-12-21": 38,
     "2026-12-22": 38,
-    "2026-12-23": 39
+    "2026-12-23": 39,
+    "2026-12-24": 40
    },
    "pushed_at": "2026-10-30T12:53:31Z",
    "referrers": [],
@@ -5220,7 +5244,8 @@
     "2026-12-20": 11,
     "2026-12-21": 11,
     "2026-12-22": 11,
-    "2026-12-23": 11
+    "2026-12-23": 11,
+    "2026-12-24": 11
    },
    "pages_path": "/despensa/",
    "pages_paths": [
@@ -5781,11 +5806,11 @@
    "gc": {
     "devices": {
      "computer": 1,
-     "phone": 2
+     "phone": 4
     },
     "referrers": [
      {
-      "count": 2,
+      "count": 4,
       "name": "(unknown)"
      },
      {
@@ -5851,7 +5876,8 @@
     "2026-12-20": 25,
     "2026-12-21": 25,
     "2026-12-22": 25,
-    "2026-12-23": 25
+    "2026-12-23": 25,
+    "2026-12-24": 27
    },
    "pages_path": "/dungeons-and-deployments/",
    "pages_paths": [
@@ -5913,7 +5939,8 @@
     "2026-12-20": 13,
     "2026-12-21": 13,
     "2026-12-22": 13,
-    "2026-12-23": 13
+    "2026-12-23": 13,
+    "2026-12-24": 14
    },
    "pushed_at": "2026-10-30T14:03:11Z",
    "referrers": [],
@@ -7174,7 +7201,8 @@
     "2026-12-20": 0,
     "2026-12-21": 0,
     "2026-12-22": 0,
-    "2026-12-23": 0
+    "2026-12-23": 0,
+    "2026-12-24": 0
    },
    "pages_path": "/garabatia/",
    "pages_paths": [
@@ -7983,7 +8011,8 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 3,
-    "2026-12-23": 3
+    "2026-12-23": 3,
+    "2026-12-24": 3
    },
    "pages_path": "/hemiciclo-fighters/",
    "pages_paths": [
@@ -8045,7 +8074,8 @@
     "2026-12-20": 2,
     "2026-12-21": 2,
     "2026-12-22": 2,
-    "2026-12-23": 2
+    "2026-12-23": 2,
+    "2026-12-24": 2
    },
    "pushed_at": "2026-10-30T12:52:52Z",
    "referrers": [],
@@ -8591,38 +8621,34 @@
     "2026-12-22": [
      1,
      1
+    ],
+    "2026-12-23": [
+     1,
+     1
     ]
    },
    "description": "Dónde va el dinero público en España, explicado claro. Datos oficiales actualizados automáticamente.",
    "gc": {
     "devices": {
      "computer": 16,
-     "phone": 46
+     "phone": 43
     },
     "referrers": [
      {
-      "count": 34,
+      "count": 35,
       "name": "(unknown)"
      },
      {
-      "count": 9,
+      "count": 8,
       "name": "hucha.bendi.dev"
      },
      {
-      "count": 4,
+      "count": 2,
       "name": "www.linkedin.com"
      },
      {
       "count": 2,
       "name": "chatgpt.com"
-     },
-     {
-      "count": 2,
-      "name": "hucha.bendi.dev/a-donde-va"
-     },
-     {
-      "count": 1,
-      "name": "Google"
      },
      {
       "count": 1,
@@ -8638,7 +8664,15 @@
      },
      {
       "count": 1,
+      "name": "hucha.bendi.dev/a-donde-va"
+     },
+     {
+      "count": 1,
       "name": "hucha.bendi.dev/quien-gasta"
+     },
+     {
+      "count": 1,
+      "name": "hucha.bendi.dev/presupuesto"
      }
     ]
    },
@@ -8699,7 +8733,8 @@
     "2026-12-20": 1398,
     "2026-12-21": 1399,
     "2026-12-22": 1399,
-    "2026-12-23": 1401
+    "2026-12-23": 1401,
+    "2026-12-24": 1402
    },
    "pages_path": "/hucha/",
    "pages_paths": [
@@ -8985,6 +9020,10 @@
     "2026-12-22": [
      0,
      0
+    ],
+    "2026-12-23": [
+     0,
+     0
     ]
    }
   },
@@ -9258,7 +9297,7 @@
    "description": "Mapa en tiempo real de los autobuses de EMT Madrid que llegan a tus paradas: dónde están, cuánto les falta y si te da tiempo a salir.",
    "gc": {
     "devices": {
-     "computer": 4,
+     "computer": 3,
      "phone": 1
     },
     "referrers": [
@@ -9325,7 +9364,8 @@
     "2026-12-20": 9,
     "2026-12-21": 9,
     "2026-12-22": 9,
-    "2026-12-23": 9
+    "2026-12-23": 9,
+    "2026-12-24": 9
    },
    "pages_path": "/marquesina/",
    "pages_paths": [
@@ -10291,7 +10331,8 @@
     "2026-12-20": 1,
     "2026-12-21": 1,
     "2026-12-22": 1,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-24": 1
    },
    "pages_path": "/punchclock/",
    "pages_paths": [
@@ -10878,7 +10919,8 @@
     "2026-12-20": 80,
     "2026-12-21": 80,
     "2026-12-22": 80,
-    "2026-12-23": 80
+    "2026-12-23": 80,
+    "2026-12-24": 80
    },
    "pages_path": "/radio/",
    "pages_paths": [
@@ -11505,7 +11547,8 @@
     "2026-12-20": 11,
     "2026-12-21": 11,
     "2026-12-22": 11,
-    "2026-12-23": 12
+    "2026-12-23": 12,
+    "2026-12-24": 12
    },
    "pages_path": "/school-rush/",
    "pages_paths": [
@@ -11567,7 +11610,8 @@
     "2026-12-20": 9,
     "2026-12-21": 9,
     "2026-12-22": 9,
-    "2026-12-23": 10
+    "2026-12-23": 10,
+    "2026-12-24": 10
    },
    "pushed_at": "2026-11-07T09:17:48Z",
    "referrers": [],
@@ -12188,14 +12232,15 @@
     "2026-12-20": 0,
     "2026-12-21": 0,
     "2026-12-22": 0,
-    "2026-12-23": 0
+    "2026-12-23": 0,
+    "2026-12-24": 0
    },
    "pages_path": "/serbenda/",
    "pages_paths": [
     "/serbenda/"
    ],
    "pages_url": "https://serbenda.github.io/serbenda/",
-   "pushed_at": "2026-12-22T12:44:56Z",
+   "pushed_at": "2026-12-23T12:23:26Z",
    "referrers": [],
    "stars": 0,
    "url": "https://github.com/serbenda/serbenda",
@@ -12810,7 +12855,8 @@
     "2026-12-20": 212,
     "2026-12-21": 212,
     "2026-12-22": 212,
-    "2026-12-23": 0
+    "2026-12-23": 0,
+    "2026-12-24": 0
    },
    "pages_path": "/",
    "pages_paths": [
@@ -13392,14 +13438,15 @@
     "2026-12-20": 0,
     "2026-12-21": 0,
     "2026-12-22": 0,
-    "2026-12-23": 0
+    "2026-12-23": 0,
+    "2026-12-24": 0
    },
    "pages_path": "/snowlog/",
    "pages_paths": [
     "/snowlog/"
    ],
    "pages_url": "https://serbenda.github.io/snowlog/",
-   "pushed_at": "2026-12-21T14:24:39Z",
+   "pushed_at": "2026-12-23T20:57:19Z",
    "referrers": [
     {
      "count": 2,
@@ -13907,7 +13954,7 @@
    "gc": {
     "devices": {
      "computer": 1,
-     "phone": 1
+     "phone": 0
     },
     "referrers": []
    },
@@ -13968,7 +14015,8 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 3,
-    "2026-12-23": 3
+    "2026-12-23": 3,
+    "2026-12-24": 3
    },
    "pages_path": "/stand-up/",
    "pages_paths": [
@@ -14582,7 +14630,8 @@
     "2026-12-20": 38,
     "2026-12-21": 38,
     "2026-12-22": 38,
-    "2026-12-23": 38
+    "2026-12-23": 38,
+    "2026-12-24": 38
    },
    "pages_path": "/story-reader/",
    "pages_paths": [
@@ -14644,7 +14693,8 @@
     "2026-12-20": 18,
     "2026-12-21": 18,
     "2026-12-22": 18,
-    "2026-12-23": 18
+    "2026-12-23": 18,
+    "2026-12-24": 18
    },
    "pushed_at": "2026-11-01T20:37:20Z",
    "referrers": [],
@@ -15249,14 +15299,15 @@
     "2026-12-20": 6,
     "2026-12-21": 6,
     "2026-12-22": 6,
-    "2026-12-23": 6
+    "2026-12-23": 6,
+    "2026-12-24": 6
    },
    "pages_path": "/uptime/",
    "pages_paths": [
     "/uptime/"
    ],
    "pages_url": "https://serbenda.github.io/uptime/",
-   "pushed_at": "2026-12-23T12:20:47Z",
+   "pushed_at": "2026-12-24T12:20:46Z",
    "referrers": [
     {
      "count": 1,
@@ -15581,8 +15632,9 @@
   "2026-12-20": 2219,
   "2026-12-21": 2221,
   "2026-12-22": 2221,
-  "2026-12-23": 2402
+  "2026-12-23": 2402,
+  "2026-12-24": 2408
  },
- "updated": "2026-12-23T12:21:39+00:00",
+ "updated": "2026-12-24T12:30:58+00:00",
  "user": "serbenda"
 }
